@@ -75,6 +75,8 @@ It uses audited results up to FY2025 and unaudited results for the nine months t
 ## 📂 Repository Contents
 
 - [Nigerian_Breweries_Equity_Research_Report_TIC_Team_F.pdf](Nigerian_Breweries_Equity_Research_Report_TIC_Team_F.pdf) — Full equity research report
+- [NB_Full_Valuation_Model_TeamF.xlsx](NB_Full_Valuation_Model_TeamF.xlsx) — Integrated financial model, including the DCF, sensitivity and scenario tabs
+- [NB_Capstone_Presentation_TeamF.pptx](NB_Capstone_Presentation_TeamF.pptx) — Presentation slides (16 slides)
 
 ## 👤 Author/Socials
 #### Lawal Azeez
